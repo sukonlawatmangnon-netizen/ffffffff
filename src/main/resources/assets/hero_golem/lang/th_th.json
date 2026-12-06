@@ -1,0 +1,33 @@
+{
+  "itemGroup.hero_golem": "วีรบุรุษ (Hero Golem)",
+  "entity.hero_golem.hero_golem": "วีรบุรุษ",
+  "item.hero_golem.hero_golem_spawn_egg": "ไข่เสกวีรบุรุษ",
+  "item.hero_golem.hero_sword": "ดาบนักรบของวีรบุรุษ",
+  "item.hero_golem.soul_orb": "ลูกแก้ววิญญาณลับ",
+  "item.hero_golem.soul_orb.desc1": "คลิกขวาใส่วีรบุรุษเพื่อปลดผนึกร่างสุดท้าย",
+  "item.hero_golem.soul_orb.desc2": "พลังเฮือกสุดท้าย... ที่ต้องแลกด้วยชีวิต",
+
+  "message.hero_golem.dormant_hint": "วีรบุรุษกำลังหลับใหล... ถือบล็อกเหล็ก %s บล็อกแล้วคลิกขวาเพื่อปลุก",
+  "message.hero_golem.need_iron": "ต้องใช้บล็อกเหล็ก %s บล็อกเพื่อปลุกวีรบุรุษ (คุณมี %s)",
+  "message.hero_golem.awaken": "ข้าตื่นแล้ว... นับจากนี้ดาบของข้าเป็นของเจ้า",
+  "message.hero_golem.not_owner": "วีรบุรุษไม่ใช่ผู้รับใช้ของคุณ",
+  "message.hero_golem.full_health": "วีรบุรุษเลือดเต็มอยู่แล้ว",
+  "message.hero_golem.healed": "รีเลือดแล้ว %s / %s (ความอ่อนแอสะสม -%s HP)",
+  "message.hero_golem.armor_equipped": "สวมเกราะ %s ให้วีรบุรุษแล้ว",
+  "message.hero_golem.upgrade_kills": "เงื่อนไขไม่ผ่าน: วีรบุรุษต้องล้มมอนสเตอร์ให้ได้ %2$s ตัว (ตอนนี้ %1$s)",
+  "message.hero_golem.upgrade_health": "เงื่อนไขไม่ผ่าน: วีรบุรุษต้องมีเลือดอย่างน้อย 50%%",
+  "message.hero_golem.upgrade_items": "ต้องใช้ %s x %s (คุณมี %s)",
+  "message.hero_golem.upgraded": "อัพเกรดวีรบุรุษเป็นเลเวล %s แล้ว!",
+  "message.hero_golem.already_ultimate": "วีรบุรุษอยู่ในร่างสุดท้ายแล้ว",
+  "message.hero_golem.mode.0": "โหมด: ตามผู้เล่น",
+  "message.hero_golem.mode.1": "โหมด: เฝ้าบ้าน (ปักหมุดตำแหน่งนี้)",
+  "message.hero_golem.mode.2": "โหมด: ยืนเฉยๆ",
+  "message.hero_golem.status": "[วีรบุรุษ] HP %1$s/%2$s | เลเวล %3$s/%4$s | ล้มมอน %5$s ตัว | ความอ่อนแอ -%6$s HP | %7$s",
+  "message.hero_golem.status_next": "อัพเกรดถัดไป: %2$s x %1$s และล้มมอนครบ %3$s ตัว",
+
+  "message.hero_golem.last_stand.1": "ข้าอาจแตกสลาย... แต่เกียรติของนักรบไม่มีวันแตก! รับดาบข้าไปซะ!",
+  "message.hero_golem.last_stand.2": "จงจำไว้... วีรบุรุษไม่เคยถอย! ที่เหลือฝากเจ้าด้วย!",
+  "message.hero_golem.last_stand.3": "ดาบเล่มนี้... ข้าฝากไว้ ส่วนศัตรูตรงหน้า... ข้าจะพาไปด้วย!",
+  "message.hero_golem.ultimate_start": "ลูกแก้วนี้... พลังเฮือกสุดท้ายของข้า จงดูไว้!",
+  "message.hero_golem.final_words": "กฎของการแลกเปลี่ยนที่เท่าเทียม มนุษย์ไม่สามารถได้อะไรมาโดยไม่สูญเสียสิ่งใดไปเลย"
+}

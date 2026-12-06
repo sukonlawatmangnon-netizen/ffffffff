@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="hero_golem"
+version="1.0.0"
+displayName="Hero Golem - วีรบุรุษ"
+description='''
+วีรบุรุษ - โกเล็มนักรบที่หลับใหลอยู่ในถ้ำใต้หมู่บ้าน
+ปลุกด้วยบล็อกเหล็ก 30 บล็อก รีเลือดด้วยเหล็ก อัพเกรด สวมเกราะ
+และเมื่อถึงเวลา... เขาจะโยนดาบให้คุณแล้วพุ่งเข้าไประเบิดตัวเอง
+
+Hero Golem - a sleeping knight golem hidden in a cave under villages.
+'''
+
+[[dependencies.hero_golem]]
+modId="forge"
+mandatory=true
+versionRange="[47.2.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.hero_golem]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"

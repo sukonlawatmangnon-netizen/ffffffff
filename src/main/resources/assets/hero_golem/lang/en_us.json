@@ -1,0 +1,33 @@
+{
+  "itemGroup.hero_golem": "Hero Golem",
+  "entity.hero_golem.hero_golem": "Hero",
+  "item.hero_golem.hero_golem_spawn_egg": "Hero Golem Spawn Egg",
+  "item.hero_golem.hero_sword": "Hero's Warrior Sword",
+  "item.hero_golem.soul_orb": "Secret Soul Orb",
+  "item.hero_golem.soul_orb.desc1": "Right-click the Hero to unleash his final form",
+  "item.hero_golem.soul_orb.desc2": "One last gasp of power... paid for with his life",
+
+  "message.hero_golem.dormant_hint": "The Hero sleeps... right-click with %s iron blocks to awaken him",
+  "message.hero_golem.need_iron": "You need %s iron blocks to awaken the Hero (you have %s)",
+  "message.hero_golem.awaken": "I am awake... from now on my sword is yours.",
+  "message.hero_golem.not_owner": "The Hero does not serve you",
+  "message.hero_golem.full_health": "The Hero is already at full health",
+  "message.hero_golem.healed": "Repaired %s / %s (accumulated weakness -%s HP)",
+  "message.hero_golem.armor_equipped": "Equipped %s on the Hero",
+  "message.hero_golem.upgrade_kills": "Condition not met: the Hero needs %2$s kills (currently %1$s)",
+  "message.hero_golem.upgrade_health": "Condition not met: the Hero needs at least 50%% health",
+  "message.hero_golem.upgrade_items": "You need %s x %s (you have %s)",
+  "message.hero_golem.upgraded": "The Hero is now level %s!",
+  "message.hero_golem.already_ultimate": "The Hero is already in his final form",
+  "message.hero_golem.mode.0": "Mode: Follow",
+  "message.hero_golem.mode.1": "Mode: Guard (this spot is pinned)",
+  "message.hero_golem.mode.2": "Mode: Stay",
+  "message.hero_golem.status": "[Hero] HP %1$s/%2$s | Level %3$s/%4$s | Kills %5$s | Weakness -%6$s HP | %7$s",
+  "message.hero_golem.status_next": "Next upgrade: %2$s x %1$s and %3$s kills",
+
+  "message.hero_golem.last_stand.1": "I may crumble... but a warrior's honour never breaks! Take my sword!",
+  "message.hero_golem.last_stand.2": "Remember this... a hero never retreats! The rest is up to you!",
+  "message.hero_golem.last_stand.3": "I leave you my blade. The enemy before me... comes with me!",
+  "message.hero_golem.ultimate_start": "This orb... my last gasp of strength. Watch closely!",
+  "message.hero_golem.final_words": "The law of equivalent exchange: a human can gain nothing without losing something in return."
+}
